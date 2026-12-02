@@ -16,10 +16,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-11-06T06:58:35Z",
-            "open_issues": 1420,
+            "open_issues": 1425,
             "owner": "pyg-team",
             "repo": "pytorch_geometric",
-            "stars": 24163,
+            "stars": 24162,
             "topics": [
               "deep-learning",
               "geometric-deep-learning",
@@ -43,10 +43,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2025-07-31T23:53:10Z",
-            "open_issues": 611,
+            "open_issues": 615,
             "owner": "dmlc",
             "repo": "dgl",
-            "stars": 14303,
+            "stars": 14304,
             "topics": [
               "deep-learning",
               "graph-neural-networks"
@@ -461,10 +461,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2025-07-31T23:53:10Z",
-                "open_issues": 611,
+                "open_issues": 615,
                 "owner": "dmlc",
                 "repo": "dgl",
-                "stars": 14303,
+                "stars": 14304,
                 "topics": [
                   "deep-learning",
                   "graph-neural-networks"
@@ -519,10 +519,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-06T06:58:35Z",
-                "open_issues": 1420,
+                "open_issues": 1425,
                 "owner": "pyg-team",
                 "repo": "pytorch_geometric",
-                "stars": 24163,
+                "stars": 24162,
                 "topics": [
                   "deep-learning",
                   "geometric-deep-learning",
@@ -924,10 +924,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2025-07-31T23:53:10Z",
-                "open_issues": 611,
+                "open_issues": 615,
                 "owner": "dmlc",
                 "repo": "dgl",
-                "stars": 14303,
+                "stars": 14304,
                 "topics": [
                   "deep-learning",
                   "graph-neural-networks"
@@ -1047,10 +1047,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2025-07-31T23:53:10Z",
-                "open_issues": 611,
+                "open_issues": 615,
                 "owner": "dmlc",
                 "repo": "dgl",
-                "stars": 14303,
+                "stars": 14304,
                 "topics": [
                   "deep-learning",
                   "graph-neural-networks"
@@ -1144,7 +1144,7 @@
                 "open_issues": 34,
                 "owner": "marius-team",
                 "repo": "marius",
-                "stars": 169,
+                "stars": 170,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:43:17.591Z"
@@ -1671,7 +1671,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T17:28:14.783Z",
+    "last_updated": "2026-12-02T00:26:05.191Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of awesome GNN systems.",
@@ -1679,7 +1679,7 @@
       "id": 504471454,
       "language": "Python",
       "license": null,
-      "last_commit": "2026-11-30T05:17:59Z",
+      "last_commit": "2026-12-01T13:16:04Z",
       "open_issues": 1,
       "owner": "ch-wan",
       "repo": "awesome-gnn-systems",
@@ -1691,7 +1691,7 @@
         "graph-systems"
       ]
     },
-    "original_repository_sha": "5aefa3f2e4f9c9f2f11b1910ef0aa5fe3962c0a3",
+    "original_repository_sha": "008824633e0aa583b6d7b3b1c301ccfe29cec0b9",
     "enhanced_repository": "enhansome/enhansome-gnn-systems",
     "enhanced_repository_description": null,
     "title": "Awesome Graph Neural Network Systems with stars"
